@@ -51,7 +51,9 @@ page 2
 
 # OUTPUT:
 ```
-![alt text](image.png)
+<img width="2240" height="1120" alt="WhatsApp Image 2026-12-09 at 14 18 51" src="https://github.com/user-attachments/assets/1b6b14cb-d617-460c-b884-54d41e0461cf" />
+
+
 ```
 # RESULT:
 The program to design, develop and deploy a web application for event registration is completed successfully.
