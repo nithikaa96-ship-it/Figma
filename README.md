@@ -52,7 +52,8 @@ page 2
 # OUTPUT:
 ```
 
-![image](image.png)
+<img width="1270" height="525" alt="image" src="https://github.com/user-attachments/assets/20f518d4-0824-4292-a985-1d999483e7c3" />
+
 
 
 ```
