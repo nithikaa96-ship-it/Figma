@@ -50,12 +50,8 @@ page 2
 ```
 
 # OUTPUT:
-```
 
-<img width="1270" height="525" alt="image" src="https://github.com/user-attachments/assets/20f518d4-0824-4292-a985-1d999483e7c3" />
+<img width="1270" height="525" alt="image" src="https://github.com/user-attachments/assets/d1b641a1-6de1-42ef-8577-bf9d6c39b7f2" />
 
-
-
-```
 # RESULT:
 The program to design, develop and deploy a web application for event registration is completed successfully.
